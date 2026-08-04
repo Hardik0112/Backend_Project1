@@ -1,0 +1,22 @@
+[
+  {
+    "title": "DevOps Masterclass",
+    "instructor": "John Doe",
+    "price": 5999
+  },
+  {
+    "title": "Node.js & Express Deep Dive",
+    "instructor": "Alice Smith",
+    "price": 4999
+  },
+  {
+    "title": "React.js Modern Development",
+    "instructor": "Bob Johnson",
+    "price": 3999
+  },
+  {
+    "title": "MongoDB Essentials",
+    "instructor": "David Wilson",
+    "price": 2999
+  }
+]
